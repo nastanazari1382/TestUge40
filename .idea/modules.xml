@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Task 3/BuildingsAndRooms/BuildingsAndRooms.iml" filepath="$PROJECT_DIR$/Task 3/BuildingsAndRooms/BuildingsAndRooms.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Task 2/Task 2.iml" filepath="$PROJECT_DIR$/Task 2/Task 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Task 3/ThursdayTaskWeek40/ThursdayTaskWeek40.iml" filepath="$PROJECT_DIR$/Task 3/ThursdayTaskWeek40/ThursdayTaskWeek40.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Uge 40-test.iml" filepath="$PROJECT_DIR$/.idea/Uge 40-test.iml" />
+    </modules>
+  </component>
+</project>
